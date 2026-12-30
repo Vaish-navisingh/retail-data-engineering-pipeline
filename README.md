@@ -182,21 +182,21 @@ Separate DAGs manage ingestion and transformation workflows.
 
 |---|---|
 
-| sondahub\_ingestion | SondaHub ingestion |
+| sondahub_ingestion | SondaHub ingestion |
 
-| shopify\_ingestion | Shopify ingestion |
+| shopify_ingestion | Shopify ingestion |
 
-| kafka\_stream\_ingestion | Kafka stream ingestion |
+| kafka_stream_ingestion | Kafka stream ingestion |
 
-| bronze\_transformation | Bronze processing |
+| bronze_transformation | Bronze processing |
 
-| silver\_transformation | Silver processing |
+| silver_transformation | Silver processing |
 
-| gold\_transformation | Gold mart creation |
+| gold_transformation | Gold mart creation |
 
-| discount\_promotion\_mart | Discount and promotion mart |
+| discount_promotion_mart | Discount and promotion mart |
 
-| retail\_master\_pipeline | Master pipeline orchestration |
+| retail_master_pipeline | Master pipeline orchestration |
 
 
 
