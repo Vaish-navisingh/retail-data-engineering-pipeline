@@ -64,9 +64,13 @@ Kafka Streams ─────┘                    │
 
 ```
 
+## Airflow DAGs
 
+The pipeline is orchestrated using Apache Airflow with separate DAGs for each ingestion source and transformation layer.
+![Airflow DAGs](docs/airflow-dags.png)
 
 \## Technology Stack
+
 
 
 
