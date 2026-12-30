@@ -1,4 +1,4 @@
-\# Retail Data Engineering Pipeline
+# Retail Data Engineering Pipeline
 
 
 
@@ -6,7 +6,7 @@ An end-to-end retail data engineering platform integrating batch ingestion, real
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,13 +14,13 @@ This project integrates data from multiple retail sources and processes it throu
 
 
 
-\### Data Sources
+### Data Sources
 
-\- Shopify API
+- Shopify API
 
-\- SondaHub API and file-based ingestion
+- SondaHub API and file-based ingestion
 
-\- Apache Kafka event streams
+- Apache Kafka event streams
 
 
 
@@ -64,12 +64,14 @@ Kafka Streams ─────┘                    │
 
 ```
 
+
 ## Airflow DAGs
 
 The pipeline is orchestrated using Apache Airflow with separate DAGs for each ingestion source and transformation layer.
-![Airflow DAGs](docs/airflow-dags.png)
 
-\## Technology Stack
+![Airflow DAGs](https://github.com/Vaish-navisingh/retail-data-engineering-pipeline/blob/main/docs/airflow-dags.png)
+
+## Technology Stack
 
 
 
@@ -100,47 +102,47 @@ The pipeline is orchestrated using Apache Airflow with separate DAGs for each in
 
 
 
-\## Pipeline Workflow
+## Pipeline Workflow
 
 
 
-\### 1. Data Ingestion
+### 1. Data Ingestion
 
-\- Shopify API data ingestion.
+- Shopify API data ingestion.
 
-\- SondaHub orders and inventory ingestion.
+- SondaHub orders and inventory ingestion.
 
-\- Kafka streaming for clickstream, orders, payments and inventory events.
+- Kafka streaming for clickstream, orders, payments and inventory events.
 
-\- Batch and streaming ingestion workflows.
-
-
-
-\### 2. Bronze Layer
-
-\- Raw data ingestion into Apache Iceberg tables.
-
-\- Amazon S3-based Iceberg warehouse.
-
-\- Ingestion audit tracking.
-
-\- Source-level data management.
+- Batch and streaming ingestion workflows.
 
 
 
-\### 3. Silver Layer
+### 2. Bronze Layer
 
-\- Data cleaning and transformation.
+- Raw data ingestion into Apache Iceberg tables.
 
-\- Data quality validation.
+- Amazon S3-based Iceberg warehouse.
 
-\- Invalid record handling and quarantine.
+- Ingestion audit tracking.
 
-\- Transformation audit tracking.
+- Source-level data management.
 
 
 
-\### 4. Gold Layer
+### 3. Silver Layer
+
+- Data cleaning and transformation.
+
+- Data quality validation.
+
+- Invalid record handling and quarantine.
+
+- Transformation audit tracking.
+
+
+
+### 4. Gold Layer
 
 
 
@@ -148,27 +150,27 @@ Business-oriented analytical marts:
 
 
 
-\- Sales Mart
+- Sales Mart
 
-\- Customer Mart
+- Customer Mart
 
-\- Inventory Mart
+- Inventory Mart
 
-\- Discount and Promotion Mart
-
-
-
-\### 5. Snowflake Integration
-
-\- Export Gold datasets in Parquet format.
-
-\- Store exports in Amazon S3.
-
-\- Integrate exported datasets with Snowflake for analytical querying.
+- Discount and Promotion Mart
 
 
 
-\## Apache Airflow Orchestration
+### 5. Snowflake Integration
+
+- Export Gold datasets in Parquet format.
+
+- Store exports in Amazon S3.
+
+- Integrate exported datasets with Snowflake for analytical querying.
+
+
+
+## Apache Airflow Orchestration
 
 
 
@@ -201,8 +203,7 @@ Separate DAGs manage ingestion and transformation workflows.
 The master pipeline supports full execution and read-only verification modes.
 
 
-
-\## Project Structure
+## Project Structure
 
 
 
@@ -256,29 +257,29 @@ retail-data-engineering-pipeline/
 
 
 
-\## Setup and Configuration
+## Setup and Configuration
 
 
 
-\### Prerequisites
+### Prerequisites
 
-\- Python 3.12+
+- Python 3.12+
 
-\- Docker Desktop
+- Docker Desktop
 
-\- Git
+- Git
 
-\- AWS account with S3 access
+- AWS account with S3 access
 
-\- Shopify API credentials
+- Shopify API credentials
 
-\- SondaHub source access
+- SondaHub source access
 
-\- Snowflake account for warehouse integration
+- Snowflake account for warehouse integration
 
 
 
-\### Clone Repository
+### Clone Repository
 
 
 
@@ -292,7 +293,7 @@ cd retail-data-engineering-pipeline
 
 
 
-\### Configure Environment
+### Configure Environment
 
 
 
@@ -330,7 +331,7 @@ Never commit `.env`, API secrets, AWS credentials or private keys.
 
 
 
-\## Execution
+## Execution
 
 
 
@@ -352,7 +353,7 @@ Never commit `.env`, API secrets, AWS credentials or private keys.
 
 
 
-\## Verification Results
+## Verification Results
 
 
 
@@ -360,19 +361,18 @@ A previously successful Iceberg verification run reported:
 
 
 
-\- 28 Iceberg tables verified.
+- 28 Iceberg tables verified.
 
-\- 30,448 total records.
+- 30,448 total records.
 
-\- 0 failed verification checks.
-
+- 0 failed verification checks.
 
 
 These figures represent a recorded verification run and may change with subsequent ingestion.
 
 
 
-\## Security
+## Security
 
 
 
@@ -386,7 +386,7 @@ These figures represent a recorded verification run and may change with subseque
 
 
 
-\## Future Scope
+## Future Scope
 
 
 
@@ -400,7 +400,7 @@ These figures represent a recorded verification run and may change with subseque
 
 
 
-\## Author
+## Author
 
 
 
