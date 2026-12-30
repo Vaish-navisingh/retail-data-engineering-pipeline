@@ -1,0 +1,67 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+airflow/logs/
+
+# Data files
+data/landing/*
+data/quarantine/*
+!data/landing/.gitkeep
+!data/quarantine/.gitkeep
+
+# Spark and Iceberg temporary files
+spark-warehouse/
+metastore_db/
+.derby/
+.checkpoints/
+checkpoints/
+_spark_metadata/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.aws/
+service-account*.json
+credentials.json
+secrets.json
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Local diagnostic output
+bronze_dry_run_log.txt
+
+# Local sample and raw data files
+data/sample/
