@@ -24,7 +24,7 @@ This project integrates data from multiple retail sources and processes it throu
 
 
 
-\## Architecture
+## Architecture
 
 
 
@@ -69,7 +69,7 @@ Kafka Streams ─────┘                    │
 
 The pipeline is orchestrated using Apache Airflow with separate DAGs for each ingestion source and transformation layer.
 
-![Airflow DAGs](https://github.com/Vaish-navisingh/retail-data-engineering-pipeline/blob/main/docs/airflow-dags.png)
+![Airflow DAGs](docs/airflow-dags.png)
 
 ## Technology Stack
 
@@ -285,7 +285,7 @@ retail-data-engineering-pipeline/
 
 ```bash
 
-git clone https://github.com/YOUR\_USERNAME/retail-data-engineering-pipeline.git
+git clone https://github.com/Vaish-navisingh/retail-data-engineering-pipeline.git
 
 cd retail-data-engineering-pipeline
 
@@ -335,21 +335,21 @@ Never commit `.env`, API secrets, AWS credentials or private keys.
 
 
 
-1\. Configure environment variables and AWS access.
+1. Configure environment variables and AWS access.
 
-2\. Build the required Docker images.
+2. Build the required Docker images.
 
-3\. Start required services using Docker Compose.
+3. Start required services using Docker Compose.
 
-4\. Open the Airflow web interface.
+4. Open the Airflow web interface.
 
-5\. Enable the required DAGs.
+5. Enable the required DAGs.
 
-6\. Trigger `retail\_master\_pipeline` in full execution mode.
+6. Trigger `retail\_master\_pipeline` in full execution mode.
 
-7\. Use verification mode to validate Iceberg tables.
+7. Use verification mode to validate Iceberg tables.
 
-8\. Review Gold marts and Snowflake integration.
+8. Review Gold marts and Snowflake integration.
 
 
 
