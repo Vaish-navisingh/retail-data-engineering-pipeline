@@ -376,13 +376,13 @@ These figures represent a recorded verification run and may change with subseque
 
 
 
-\- `.env` is excluded through `.gitignore`.
+- `.env` is excluded through `.gitignore`.
 
-\- `.env.example` contains placeholders only.
+- `.env.example` contains placeholders only.
 
-\- AWS credentials are resolved at runtime.
+- AWS credentials are resolved at runtime.
 
-\- Never publish API secrets, access tokens or private keys.
+- Never publish API secrets, access tokens or private keys.
 
 
 
@@ -390,13 +390,13 @@ These figures represent a recorded verification run and may change with subseque
 
 
 
-\- BI dashboards and reporting integration.
+- BI dashboards and reporting integration.
 
-\- Advanced retail analytics.
+- Advanced retail analytics.
 
-\- Additional data quality monitoring.
+- Additional data quality monitoring.
 
-\- Enhanced incremental processing and automation.
+- Enhanced incremental processing and automation.
 
 
 
@@ -404,7 +404,7 @@ These figures represent a recorded verification run and may change with subseque
 
 
 
-\*\*Vaishnavi Singh\*\*
+**Vaishnavi Singh**
 
 
 
